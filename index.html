@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Lottery Number Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h2>🍀 Lucky Lottery Generator</h2>
+
+        <div class="input-group">
+            <label for="game-type">Select Game Type:</label>
+            <select id="game-type">
+                <option value="6-49">Standard (6 numbers out of 49)</option>
+                <option value="5-35">Power/Mini (5 numbers out of 35)</option>
+                <option value="6-55">Mega (6 numbers out of 55)</option>
+            </select>
+        </div>
+
+        <button id="generate-btn">Generate Lucky Numbers</button>
+
+        <div id="result" class="result-box">
+            <div id="numbers-container" class="numbers-grid">
+                <span class="ball placeholder">?</span>
+                <span class="ball placeholder">?</span>
+                <span class="ball placeholder">?</span>
+                <span class="ball placeholder">?</span>
+                <span class="ball placeholder">?</span>
+                <span class="ball placeholder">?</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
